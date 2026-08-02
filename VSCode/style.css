@@ -1,0 +1,2166 @@
+body {
+
+    margin:0;
+    height:100vh;
+
+    font-family: Georgia, serif;
+
+    overflow:hidden;
+
+}
+
+
+/* BACKGROUND */
+
+.entrance {
+
+    background-image:url("images/sky.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+
+/* TEXT BOX */
+
+.welcome {
+
+    text-align:center;
+
+    color:white;
+
+    width:450px;
+
+    padding:45px;
+
+   .welcome {
+
+    background:
+    linear-gradient(
+    135deg,
+    rgba(255,255,255,0.18),
+    rgba(255,190,220,0.18)
+    );
+
+    border:2px solid rgba(255,220,240,0.5);
+
+    box-shadow:
+    0 0 35px rgba(255,200,230,0.5);
+
+}
+
+    border:3px solid rgba(255,80,130,0.6);
+
+    border-radius:35px;
+
+
+    box-shadow:
+    0 0 30px rgba(255,80,150,0.7);
+
+
+}
+
+
+/* TITLE */
+
+h1 {
+
+    font-size:60px;
+
+    margin:0;
+
+}
+
+
+/* LOVE TEXT */
+
+.love {
+
+    font-size:35px;
+
+    color:pink;
+
+}
+
+
+/* HEART BUTTON */
+
+.heart-button {
+    padding: 15px 45px;
+    border: none;
+    border-radius: 50px;
+
+    background: linear-gradient(135deg, #ff9acb, #ff4f9a);
+    color: white;
+
+    font-size: 20px;
+    font-family: "Poppins", sans-serif;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 0 15px rgba(255, 120, 190, 0.8),
+        0 0 35px rgba(255, 80, 160, 0.5);
+
+    transition: 0.3s ease;
+
+    animation: heartbeat 2s infinite;
+}
+
+.heart-button:hover {
+    transform: scale(1.12);
+
+    box-shadow:
+        0 0 25px rgba(255, 120, 200, 1),
+        0 0 60px rgba(255, 80, 160, 0.8);
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+
+
+/* FLOWERS */
+
+.flowers {
+
+    position:absolute;
+
+    bottom:20px;
+
+    width:100%;
+
+    text-align:center;
+
+    font-size:50px;
+
+}
+
+
+/* SPARKLING STARS */
+
+.stars {
+
+    position:absolute;
+
+    width:100%;
+    height:100%;
+
+    
+    animation:twinkle 3s infinite;
+
+}
+
+
+@keyframes twinkle {
+
+    50% {
+
+        opacity:0.4;
+
+    }
+
+}
+/* Moon glow */
+
+.moon {
+
+    position:absolute;
+
+    top:80px;
+    right:120px;
+
+    width:120px;
+    height:120px;
+
+    background:white;
+
+    border-radius:50%;
+
+    box-shadow:
+    0 0 40px white,
+    0 0 100px rgba(255,255,255,0.8);
+
+    opacity:0.9;
+
+}
+
+
+/* Clouds */
+
+.cloud {
+
+    position:absolute;
+
+    width:280px;
+    height:90px;
+
+    background:rgba(255,255,255,0.18);
+
+    border-radius:100px;
+
+    filter:blur(2px);
+
+}
+
+
+.cloud:before,
+.cloud:after {
+
+    content:"";
+
+    position:absolute;
+
+    background:rgba(255,255,255,0.18);
+
+    border-radius:50%;
+
+}
+
+
+.cloud:before {
+
+    width:130px;
+    height:130px;
+
+    top:-55px;
+    left:45px;
+
+}
+
+
+.cloud:after {
+
+    width:100px;
+    height:100px;
+
+    top:-35px;
+    right:35px;
+
+}
+
+
+.cloud1 {
+
+    top:150px;
+
+    left:-350px;
+
+    animation:cloudRight 60s linear infinite;
+
+}
+
+
+.cloud2 {
+
+    top:380px;
+
+    right:-400px;
+
+    left:auto;
+
+    animation:cloudLeft 90s linear infinite;
+
+}
+
+
+
+@keyframes cloudRight {
+
+    from {
+
+        transform:translateX(0);
+
+    }
+
+
+    to {
+
+        transform:translateX(160vw);
+
+    }
+
+}
+
+
+
+@keyframes cloudLeft {
+
+    from {
+
+        transform:translateX(0);
+
+    }
+
+
+    to {
+
+        transform:translateX(-160vw);
+
+    }
+
+}
+
+
+
+/* Floating flower petals */
+
+.petals {
+
+    position:absolute;
+
+    top:-50px;
+
+    left:30%;
+
+    font-size:40px;
+
+    animation:fall 12s linear infinite;
+
+}
+
+
+@keyframes fall {
+
+    from {
+
+        transform:translateY(0) rotate(0deg);
+
+    }
+
+    to {
+
+        transform:translateY(110vh) rotate(360deg);
+
+    }
+
+}
+
+.stars {
+
+    position:absolute;
+
+    width:100%;
+    height:100%;
+
+    z-index:2;
+
+    pointer-events:none;
+
+}
+
+
+.stars span {
+
+    position:absolute;
+
+    font-size:25px;
+
+    animation:starFloat 4s infinite ease-in-out;
+
+    filter:
+    drop-shadow(0 0 8px pink)
+    drop-shadow(0 0 15px white);
+
+}
+
+
+
+.stars span:nth-child(1){
+
+    top:15%;
+    left:20%;
+
+}
+
+
+.stars span:nth-child(2){
+
+    top:25%;
+    left:75%;
+
+    font-size:35px;
+
+    animation-delay:1s;
+
+}
+
+
+.stars span:nth-child(3){
+
+    top:60%;
+    left:30%;
+
+    animation-delay:2s;
+
+}
+
+
+
+.stars span:nth-child(4){
+
+    top:35%;
+    left:55%;
+
+    font-size:40px;
+
+    animation-delay:0.5s;
+
+}
+
+
+
+.stars span:nth-child(5){
+
+    top:75%;
+    left:80%;
+
+    animation-delay:1.5s;
+
+}
+
+
+
+.stars span:nth-child(6){
+
+    top:10%;
+    left:45%;
+
+    animation-delay:2.5s;
+
+}
+
+
+
+@keyframes starFloat {
+
+    0%,100% {
+
+        opacity:0.5;
+
+        transform:scale(1) rotate(0deg);
+
+    }
+
+
+    50% {
+
+        opacity:1;
+
+        transform:scale(1.3) rotate(15deg);
+
+    }
+
+}
+
+
+
+@keyframes twinkle {
+
+    from {
+        opacity:0.3;
+        transform:scale(1);
+    }
+
+    to {
+        opacity:1;
+        transform:scale(2);
+    }
+
+}
+h1 {
+
+    color:white;
+
+    text-shadow:
+    0 0 10px pink,
+    0 0 25px rgba(255,100,180,0.8);
+
+}
+.love {
+
+    font-size:35px;
+
+    color:#ffb6d9;
+
+    animation:heartbeat 2s infinite;
+
+}
+
+
+@keyframes heartbeat {
+
+    50% {
+
+        transform:scale(1.08);
+
+    }
+
+}
+
+.best-image {
+
+    position:absolute;
+
+    top:90px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:280px;
+
+    filter:
+    drop-shadow(0 0 15px pink);
+
+    animation:floatBest 4s ease-in-out infinite;
+
+    z-index:5;
+
+}
+
+
+
+.best-message {
+
+    position:absolute;
+
+    top:40px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    font-size:35px;
+
+    font-family:"Brush Script MT", cursive;
+
+    color:#fff0f7;
+
+    text-shadow:
+    0 0 10px pink,
+    0 0 25px hotpink;
+
+    z-index:5;
+
+    animation:floatMessage 4s ease-in-out infinite;
+
+}
+
+
+@keyframes floatMessage {
+
+    0%,100% {
+
+        transform:translateX(-50%) translateY(0);
+
+    }
+
+
+    50% {
+
+        transform:translateX(-50%) translateY(-12px);
+
+    }
+
+}       
+
+
+    /* PAGE 2 GARDEN */
+
+.garden-page {
+
+    width:100vw;
+    height:100vh;
+
+    position:relative;
+
+    overflow:hidden;
+
+    background:linear-gradient(
+        to right,
+        #ffd6e7,
+        #fff5fa
+    );
+
+}
+
+
+/* IMAGE */
+
+/* WHOLE PAGE */
+
+/* GARDEN PAGE */
+
+.garden-page {
+
+    width:100vw;
+    height:100vh;
+
+    position:relative;
+
+    overflow:hidden;
+
+    background:
+    radial-gradient(circle at center, #fff9ef, #dcefd2);
+
+}
+
+
+/* GARDEN IMAGE */
+
+/* GARDEN PAGE */
+
+.garden-page {
+
+    width:100vw;
+    height:100vh;
+
+    position:relative;
+
+    overflow:hidden;
+
+    background:linear-gradient(
+        to right,
+        #ffd6e7,
+        #fff5fa
+    );
+
+}
+
+
+/* IMAGE */
+
+.garden-background {
+
+    position:absolute;
+
+    top:50%;
+    left:50%;
+
+    transform:translate(-50%, -50%);
+
+    height:100%;
+    width:auto;
+
+    object-fit:contain;
+
+    z-index:1;
+
+    pointer-events:none;
+
+}
+
+
+/* LEFT LOVE TEXT */
+
+.side-love {
+
+    position:absolute;
+
+    left:30px;
+    top:50%;
+
+    transform:translateY(-50%);
+
+    font-family:Georgia, serif;
+
+    font-size:45px;
+
+    font-weight:bold;
+
+    line-height:1.1;
+
+    color:#d94f8a;
+
+    text-align:center;
+
+    z-index:2;
+
+    text-shadow:
+    2px 2px 10px white;
+
+}
+
+
+/* RIGHT CUTE TEXT */
+
+.cute-text {
+
+    position:absolute;
+
+    right:40px;
+    top:50%;
+
+    transform:translateY(-50%);
+
+    font-family:Georgia, serif;
+
+    font-size:42px;
+
+    font-style:italic;
+
+    font-weight:bold;
+
+    color:#d94f8a;
+
+    text-align:center;
+
+    line-height:1.1;
+
+    z-index:2;
+
+    text-shadow:
+    2px 2px 10px white;
+
+}
+
+/* FLOWER BUTTONS */
+
+.flower {
+
+    position:absolute;
+
+    font-size:50px;
+
+    cursor:pointer;
+
+    z-index:5;
+
+}
+
+
+/* MOVE FLOWERS AROUND */
+
+.flower1 {
+
+    left:35%;
+    top:65%;
+
+}
+
+
+.flower2 {
+
+    left:55%;
+    top:45%;
+
+}
+
+
+.flower3 {
+
+    left:70%;
+    top:70%;
+
+}
+
+
+/* MESSAGE POPUP */
+
+#message-box {
+
+    display:none;
+
+    position:absolute;
+
+    left:50%;
+
+    bottom:80px;
+
+    transform:translateX(-50%);
+
+
+    width:600px;
+
+    max-width:80vw;
+
+    height:350px;
+
+
+    overflow-y:auto;
+
+
+    background:rgba(255,240,248,0.95);
+
+
+    padding:30px 40px;
+
+
+    border-radius:35px;
+
+
+    border:3px solid rgba(255,120,180,0.6);
+
+
+    font-family:Georgia, serif;
+
+    font-size:17px;
+
+    line-height:1.7;
+
+
+    text-align:center;
+
+
+    color:#d45a91;
+
+
+    z-index:50;
+
+
+    box-shadow:
+
+    0 0 20px pink,
+
+    0 0 50px rgba(255,80,160,0.8);
+
+}
+
+
+@keyframes appear {
+
+from {
+opacity:0;
+transform:translateX(-50%) translateY(20px);
+}
+
+to {
+opacity:1;
+transform:translateX(-50%) translateY(0);
+}
+
+}
+
+.flower {
+
+    position:absolute;
+
+    font-size:45px;
+
+    cursor:pointer;
+
+    z-index:5;
+
+    transition:0.3s;
+
+}
+
+
+.flower:hover {
+
+    transform:scale(1.25);
+
+}
+
+
+/* POSITIONS */
+
+.flower1 {
+    left:15%;
+    top:45%;
+}
+
+
+.flower2 {
+    left:85%;
+    top:85%;
+}
+
+
+.flower3 {
+    left:76%;
+    top:46%;
+}
+
+
+.flower4 {
+    left:18%;
+    top:80%;
+}
+
+
+.flower5 {
+    left:47%;
+    top:60%;
+}
+
+
+.flower6 {
+    left:65%;
+    top:61%;
+}
+
+
+.flower7 {
+    left:72%;
+    top:62%;
+}
+
+
+.flower8 {
+    left:38%;
+    top:70%;
+}
+
+
+.flower9 {
+    left:57%;
+    top:72%;
+}
+
+
+.flower10 {
+    left:27%;
+    top:72%;
+}
+.back-button {
+
+    position:absolute;
+
+    top:20px;
+
+    right:20px;
+
+    padding:8px 16px;
+
+    background:rgba(255,255,255,0.75);
+
+    border-radius:20px;
+
+    color:#d45a91;
+
+    font-family:Georgia, serif;
+
+    font-size:14px;
+
+    text-decoration:none;
+
+    z-index:10;
+
+    box-shadow:0 0 10px white;
+
+    transition:0.3s;
+
+}
+
+
+.back-button:hover {
+
+    transform:scale(1.1);
+
+    background:white;
+
+}
+
+.final-star {
+
+    position:absolute;
+
+    top:8%;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    font-size:80px;
+
+    z-index:6;
+
+    animation: glow 2s infinite alternate;
+
+}
+
+
+@keyframes glow {
+
+from {
+
+    filter:drop-shadow(0 0 10px gold);
+
+    transform:translateX(-50%) scale(1);
+
+}
+
+
+to {
+
+    filter:drop-shadow(0 0 35px white);
+
+    transform:translateX(-50%) scale(1.15);
+
+}
+
+}
+
+.petal {
+
+position:absolute;
+
+animation:fall 10s linear infinite;
+
+}
+
+@keyframes fall {
+
+from {
+top:-10%;
+}
+
+to {
+top:110%;
+}
+
+}
+
+.flower:hover {
+
+filter:drop-shadow(0 0 15px pink);
+
+transform:scale(1.3);
+
+}
+
+.garden-background {
+
+animation: breathe 8s infinite alternate;
+
+}
+
+
+@keyframes breathe {
+
+from {
+transform:translate(-50%,-50%) scale(1);
+}
+
+to {
+transform:translate(-50%,-50%) scale(1.03);
+}
+
+}
+
+.flower:active {
+
+    transform:scale(1.5);
+
+}
+
+.flower {
+    opacity:0.9;
+}
+
+#message-box::-webkit-scrollbar {
+    width:8px;
+}
+
+#message-box::-webkit-scrollbar-thumb {
+    border-radius:20px;
+}
+
+
+
+
+
+
+@media (max-width:600px) {
+
+
+    .garden-page {
+        width:100vw;
+        height:100vh;
+        overflow:hidden;
+    }
+
+
+    .garden-background {
+
+        height:100%;
+
+        width:auto;
+
+        object-fit:cover;
+
+    }
+
+
+    .side-love {
+
+        left:10px;
+
+        font-size:25px;
+
+    }
+
+
+    .cute-text {
+
+        right:10px;
+
+        font-size:25px;
+
+    }
+
+
+    .flower {
+
+        font-size:30px;
+
+    }
+
+
+    #message-box {
+
+        width:80vw;
+
+        max-width:none;
+
+        max-height:40vh;
+
+        padding:20px;
+
+        font-size:14px;
+
+        line-height:1.5;
+
+    }
+
+
+    .final-star {
+
+        font-size:50px;
+
+    }
+
+
+    .back-button {
+
+        font-size:12px;
+
+        padding:6px 12px;
+
+    }
+
+
+}
+
+/* LOVE MESSAGE POPUP */
+
+/* FINAL MESSAGE BOX FIX */
+
+#message-box {
+
+    display:none;
+
+    position:absolute;
+
+    left:50%;
+
+    bottom:80px;
+
+    transform:translateX(-50%);
+
+    width:600px;
+
+    max-width:80vw;
+
+    height:350px;
+
+    overflow-y:auto;
+
+    padding:35px 45px;
+
+    box-sizing:border-box;
+
+    background:
+    linear-gradient(
+        135deg,
+        rgba(255,220,235,0.95),
+        rgba(255,170,210,0.95)
+    );
+
+    border:3px solid rgba(255,120,180,0.7);
+
+    border-radius:35px;
+
+    font-family:Georgia, serif;
+
+    font-size:16px;
+
+    line-height:1.7;
+
+    text-align:center;
+
+    color:#8b2450;
+
+    z-index:50;
+
+    box-shadow:
+    0 0 20px pink,
+    0 0 60px rgba(255,80,160,0.8);
+
+}
+
+
+#message-box::-webkit-scrollbar {
+
+    width:8px;
+
+}
+
+
+#message-box::-webkit-scrollbar-thumb {
+
+    background:pink;
+
+    border-radius:20px;
+
+}
+
+/* FINAL LOVE MESSAGE STYLE */
+
+#message-box {
+
+    display:none;
+
+    position:absolute;
+
+    left:50%;
+
+    bottom:80px;
+
+    transform:translateX(-50%);
+
+    width:600px;
+
+    max-width:80vw;
+
+    height:350px;
+
+
+    overflow-y:auto;
+
+    scrollbar-width:none; /* Firefox */
+
+    -ms-overflow-style:none; /* Internet Explorer */
+
+
+    padding:35px 45px;
+
+    box-sizing:border-box;
+
+
+    background:
+    linear-gradient(
+        135deg,
+        rgba(255,220,235,0.96),
+        rgba(255,170,210,0.96)
+    );
+
+
+    border:3px solid rgba(255,120,180,0.8);
+
+    border-radius:35px;
+
+
+    font-family:Georgia, serif;
+
+    font-size:17px;
+
+    line-height:1.7;
+
+    text-align:center;
+
+
+    color:#7d1745;
+
+
+    z-index:50;
+
+
+    box-shadow:
+
+    0 0 25px pink,
+
+    0 0 60px hotpink,
+
+    0 0 100px rgba(255,100,180,0.8);
+
+}
+
+
+/* REMOVE CHROME SCROLLBAR */
+
+#message-box::-webkit-scrollbar {
+
+    display:none;
+
+}
+
+
+/* GLOW TITLE ABOVE MESSAGE */
+
+#message-box::before {
+
+    content:"❤️ I LOVE YOU SHIRLI ❤️";
+
+    position:absolute;
+
+    top:-55px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+
+    font-family:Georgia, serif;
+
+    font-size:28px;
+
+    font-weight:bold;
+
+    white-space:nowrap;
+
+
+    color:#ff4f9a;
+
+
+    text-shadow:
+
+    0 0 10px white,
+
+    0 0 25px hotpink,
+
+    0 0 45px pink;
+
+
+    animation:loveGlow 2s infinite alternate;
+
+}
+
+
+@keyframes loveGlow {
+
+    from {
+
+        opacity:0.7;
+
+        filter:brightness(1);
+
+    }
+
+
+    to {
+
+        opacity:1;
+
+        filter:brightness(1.5);
+
+    }
+
+}
+
+.love-title {
+
+    display:none;
+
+    position:absolute;
+
+    left:50%;
+
+    bottom:440px;
+
+    transform:translateX(-50%);
+
+
+    font-family:Georgia, serif;
+
+    font-size:30px;
+
+    font-weight:bold;
+
+
+    color:#ff4f9a;
+
+
+    white-space:nowrap;
+
+
+    text-shadow:
+
+    0 0 10px white,
+
+    0 0 25px hotpink,
+
+    0 0 45px pink;
+
+
+    z-index:100;
+
+
+    animation:loveGlow 2s infinite alternate;
+
+}
+
+
+
+@keyframes loveGlow {
+
+    from {
+
+        opacity:0.7;
+
+    }
+
+
+    to {
+
+        opacity:1;
+
+    }
+
+}
+
+.close-button {
+
+    margin-top:20px;
+
+    padding:10px 25px;
+
+    border:none;
+
+    border-radius:25px;
+
+
+    background:linear-gradient(
+        135deg,
+        #ff9acb,
+        #ff4f9a
+    );
+
+
+    color:white;
+
+    font-family:Georgia, serif;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+
+    cursor:pointer;
+
+
+    box-shadow:
+
+    0 0 15px pink,
+
+    0 0 30px hotpink;
+
+
+    transition:0.3s;
+
+}
+
+
+.close-button:hover {
+
+    transform:scale(1.1);
+
+    box-shadow:
+
+    0 0 25px white,
+
+    0 0 50px hotpink;
+
+}
+
+.close-button {
+
+    display:none;
+
+    position:absolute;
+
+    left:50%;
+
+    bottom:40px;
+
+    transform:translateX(-50%);
+
+
+    padding:10px 30px;
+
+    border:none;
+
+    border-radius:30px;
+
+
+    background:linear-gradient(
+        135deg,
+        #ff9acb,
+        #ff4f9a
+    );
+
+
+    color:white;
+
+    font-family:Georgia, serif;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+
+    cursor:pointer;
+
+
+    z-index:200;
+
+
+    box-shadow:
+
+    0 0 15px pink,
+
+    0 0 40px hotpink;
+
+
+}
+
+
+.close-button:hover {
+
+    transform:translateX(-50%) scale(1.1);
+
+}
+
+.love-title {
+
+    display:none;
+
+    position:absolute;
+
+    left:50%;
+
+    bottom:440px;
+
+    transform:translateX(-50%);
+
+
+    font-family:Georgia, serif;
+
+    font-size:30px;
+
+    font-weight:bold;
+
+
+    color:#ff4f9a;
+
+
+    white-space:nowrap;
+
+
+    text-shadow:
+
+    0 0 10px white,
+
+    0 0 25px hotpink,
+
+    0 0 50px pink;
+
+
+    z-index:200;
+
+
+    animation:titlePulse 2s infinite alternate;
+
+}
+
+
+
+@keyframes titlePulse {
+
+    from {
+
+        opacity:0.7;
+
+        transform:translateX(-50%) scale(1);
+
+    }
+
+
+    to {
+
+        opacity:1;
+
+        transform:translateX(-50%) scale(1.08);
+
+    }
+
+}
+
+.final-message {
+
+    display:none;
+
+    position:absolute;
+
+    top:50%;
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    width:650px;
+
+    max-width:85vw;
+
+    max-height:75vh;
+
+    overflow-y:auto;
+
+
+    background:
+    linear-gradient(
+    135deg,
+    rgba(255,230,240,0.97),
+    rgba(255,190,220,0.97)
+    );
+
+
+    padding:45px;
+
+    border-radius:40px;
+
+
+    border:3px solid white;
+
+
+    z-index:200;
+
+
+    text-align:center;
+
+
+    box-shadow:
+
+    0 0 30px white,
+    0 0 80px hotpink;
+
+
+    animation:finalAppear 1s ease;
+
+}
+
+
+
+.final-title {
+
+    font-family:"Brush Script MT", cursive;
+
+    font-size:45px;
+
+    color:#ff3f8e;
+
+
+    text-shadow:
+
+    0 0 10px white,
+    0 0 30px hotpink;
+
+
+    animation:titlePulse 2s infinite alternate;
+
+}
+
+
+
+.final-text {
+
+    margin-top:25px;
+
+    font-family:Georgia, serif;
+
+    font-size:20px;
+
+    line-height:1.8;
+
+    color:#8b2450;
+
+}
+
+
+
+.close-final {
+
+    margin-top:25px;
+
+    padding:12px 35px;
+
+    border:none;
+
+    border-radius:30px;
+
+
+    background:#ff6fae;
+
+    color:white;
+
+
+    font-size:18px;
+
+    cursor:pointer;
+
+
+    box-shadow:
+
+    0 0 20px pink;
+
+}
+
+
+
+@keyframes finalAppear {
+
+from {
+
+opacity:0;
+
+transform:translate(-50%,-50%) scale(0.7);
+
+}
+
+
+to {
+
+opacity:1;
+
+transform:translate(-50%,-50%) scale(1);
+
+}
+
+}
+
+
+
+@keyframes titlePulse {
+
+from {
+
+transform:scale(1);
+
+}
+
+
+to {
+
+transform:scale(1.08);
+
+}
+
+}
+
+/* LAST LOVE UNIVERSE */
+
+.love-universe {
+
+    width:100vw;
+    height:100vh;
+
+    overflow:hidden;
+
+    position:relative;
+
+    background:
+    radial-gradient(circle at center,
+    #5c245f,
+    #100018,
+    #020006);
+
+}
+
+
+/* MAIN LOVE CONTENT */
+
+.love-core {
+
+    position:absolute;
+
+    top:50%;
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    text-align:center;
+
+    z-index:5;
+
+    color:white;
+
+    width:90%;
+
+}
+
+
+/* BIG LOVE TEXT */
+
+.love-core h1 {
+
+    font-size:70px;
+
+    font-family:"Brush Script MT", cursive;
+
+    color:#ffb6e0;
+
+    text-shadow:
+    0 0 15px white,
+    0 0 40px pink,
+    0 0 100px hotpink;
+
+    animation:lovePulse 2s infinite alternate;
+
+}
+
+
+.love-core h2 {
+
+    font-size:55px;
+
+    letter-spacing:15px;
+
+    color:white;
+
+    text-shadow:
+    0 0 20px pink;
+
+    animation:nameFloat 4s infinite;
+
+}
+
+
+.love-core p {
+
+    font-size:24px;
+
+    color:#ffe6f3;
+
+}
+
+
+.small-message {
+
+    font-size:18px!important;
+
+    line-height:1.8;
+
+}
+
+
+/* LOVE ANIMATION */
+
+@keyframes lovePulse {
+
+    from {
+
+        transform:scale(1);
+
+    }
+
+    to {
+
+        transform:scale(1.1);
+
+    }
+
+}
+
+
+@keyframes nameFloat {
+
+    50% {
+
+        transform:translateY(-15px);
+
+    }
+
+}
+
+
+/* STARS */
+
+.stars {
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    font-size:40px;
+
+    opacity:0.8;
+
+    animation:starsMove 10s infinite alternate;
+
+}
+
+
+@keyframes starsMove {
+
+    from {
+
+        transform:translateY(0);
+
+    }
+
+    to {
+
+        transform:translateY(-40px);
+
+    }
+
+}
+
+
+
+/* MOON */
+
+.moon {
+
+    position:absolute;
+
+    top:60px;
+
+    right:80px;
+
+    font-size:90px;
+
+    filter:drop-shadow(0 0 30px white);
+
+}
+
+
+
+/* FLOATING HEARTS */
+
+.heart {
+
+    position:absolute;
+
+    bottom:-50px;
+
+    font-size:35px;
+
+    animation:rise linear forwards;
+
+    z-index:2;
+
+}
+
+
+@keyframes rise {
+
+    from {
+
+        transform:translateY(0) scale(1);
+
+        opacity:1;
+
+    }
+
+
+    to {
+
+        transform:translateY(-110vh) scale(1.5);
+
+        opacity:0;
+
+    }
+
+}
+
+
+
+/* SHIRLI ANGEL PHOTO */
+
+
+.angel-halo {
+
+    position:relative;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:8px;
+
+    font-size:22px;
+
+    margin-bottom:20px;
+
+    animation:haloGlow 3s infinite alternate;
+
+}
+
+
+
+.shirli-photo {
+
+
+    width:100px;
+
+    height:100px;
+
+
+    object-fit:cover;
+
+
+    border-radius:50%;
+
+
+    border:3px solid #ffd77a;
+
+
+    box-shadow:
+
+    0 0 10px gold,
+
+    0 0 25px pink,
+
+    0 0 40px white;
+
+
+    animation:angelFloat 4s ease-in-out infinite;
+
+
+}
+
+
+
+.angel-halo:before {
+
+
+    content:"";
+
+
+    position:absolute;
+
+
+    width:150px;
+
+    height:150px;
+
+
+    border-radius:50%;
+
+
+    background:
+
+    radial-gradient(circle,
+
+    rgba(255,230,150,0.5),
+
+    transparent 70%);
+
+
+    z-index:-1;
+
+
+}
+
+
+
+@keyframes angelFloat {
+
+
+    0%,100% {
+
+        transform:translateY(0);
+
+    }
+
+
+    50% {
+
+        transform:translateY(-10px);
+
+    }
+
+
+}
+
+
+@keyframes haloGlow {
+
+
+    from {
+
+        filter:drop-shadow(0 0 10px pink);
+
+    }
+
+
+    to {
+
+        filter:drop-shadow(0 0 30px gold);
+
+    }
+
+}
+
+
+
+/* BACK BUTTON */
+
+
+.back-home {
+
+
+    position:absolute;
+
+    bottom:30px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    z-index:20;
+
+}
+
+
+
+.back-home a {
+
+
+    text-decoration:none;
+
+    color:white;
+
+    font-size:16px;
+
+    padding:15px 35px;
+
+    border-radius:40px;
+
+    background:rgba(255,120,190,0.5);
+
+
+    box-shadow:
+
+    0 0 30px pink;
+
+
+}

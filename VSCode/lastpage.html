@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>I Love You Shirli ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="love-universe">
+
+
+<div class="stars">
+    ✨　⭐　✨　🌟　✨　⭐
+</div>
+
+<div class="angel-halo">
+
+    🌸 🌼 🌸
+    
+    <img src="images/shirli.jpg" class="shirli-photo">
+
+    🌸 🌼 🌸
+
+</div>
+
+
+
+<div class="love-core">
+
+
+<h1>
+I LOVE YOU
+</h1>
+
+
+<h2>
+SHIRLI KHATARI
+</h2>
+
+
+<p>
+My favourite person in this entire universe 🌸
+</p>
+
+
+<p class="small-message">
+
+Out of all the stars in the sky,
+<br>
+I would still choose you.
+
+<br><br>
+
+Out of every flower in every garden,
+<br>
+you will always be my favourite.
+Forever blooming.
+Forever shining.
+Forever you.
+I love you
+❤️
+
+</p>
+
+
+</div>
+
+
+<div class="moon">
+🌙
+</div>
+
+
+<div class="back-home">
+
+<a href="index.html">
+🌸 Return to Garden
+</a>
+
+</div>
+
+
+</div>
+
+
+
+<script>
+
+
+// create floating hearts
+
+setInterval(()=>{
+
+let heart=document.createElement("span");
+
+heart.innerHTML="💗";
+
+heart.className="heart";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.animationDuration=
+(5+Math.random()*5)+"s";
+
+
+document.body.appendChild(heart);
+
+
+setTimeout(()=>{
+
+heart.remove();
+
+},10000);
+
+
+},500);
+
+
+
+</script>
+
+
+
+</body>
+
+</html>
